@@ -93,3 +93,7 @@ Other experiments:
 - **Dropping very common terms:** words like "memory" and "system" appear in most chunks of an OS or architecture textbook and add noise to keyword ranking.
 - **Refuse instead of guess:** the prompt tells the model to say it can't find the answer when the excerpts do not cover the question.
 - **Incremental indexing:** unchanged files are skipped by SHA-256 hash.
+
+## Contact
+
+Pavan S, CSE student. Email: pavan57418@gmail.com. LinkedIn: https://www.linkedin.com/in/pavan-s-0025b1334/.   
